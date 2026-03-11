@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDEyMDAiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuY2xzLTEgewogICAgICAgIGZpbGw6ICNlZmMwMGY7CiAgICAgIH0KCiAgICAgIC5jbHMtMiB7CiAgICAgICAgZmlsbDogIzAwYTg2YjsKICAgICAgfQogICAgPC9zdHlsZT4KICA8L2RlZnM+CiAgPHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMzg4Ljk1LDc1NC4xN2gtNzAuMDVsLTE4Mi4wNCwxODEuODNjMzUuMjQsNDguODMsNzgsOTEuNTksMTI2LjgzLDEyNi45M2wyMDcuMjMtMjA3LjEzYy0zNi4zOS0yNC45OS02NS4xNC02MC4yMy04MS45Ny0xMDEuNjNaIi8+CiAgPHBhdGggY2xhc3M9ImNscy0yIiBkPSJNNTEwLjEzLDg3Ny40NXYyODcuODVjMjkuMjgsNC42LDU5LjI4LDcsODkuODIsN3M2MC40NC0yLjQsODkuNzEtN3YtMjg3Ljc1Yy0yNy42LDExLjgxLTU3LjgyLDE4LjMtODkuNzEsMTguM3MtNjIuMjEtNi41OS04OS44Mi0xOC40WiIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTcyOC44Nyw4NTUuOTFsMjA3LjM0LDIwNy4yNGM0OC43My0zNS4zNCw5MS41OS03OC4zMiwxMjYuOTQtMTI2Ljk0bC0yMzcuMzUtMjM3LjE0Yy04Ljc4LDY1LjA0LTQ1LjE3LDEyMS4yOS05Ni45MywxNTYuODRaIi8+CiAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNNjg5LjY2LDMyMi40NVYzNC43Yy0yOS4yOC00LjYtNTkuMTgtNy4wMS04OS43MS03LjAxcy02MC41NCwyLjQxLTg5LjgyLDcuMDF2Mjg3Ljg1YzI3LjYtMTEuODIsNTcuOTMtMTguNCw4OS44Mi0xOC40czYyLjExLDYuNDgsODkuNzEsMTguM1oiLz4KICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik00NzAuOTIsMzQ0LjNsLTIwNy4yMy0yMDcuMzRjLTQ4LjgzLDM1LjM0LTkxLjU5LDc4LjIxLTEyNi44MywxMjYuOTNsMjM3LjI0LDIzNy4zNWM4Ljc4LTY1LjE0LDQ1LjA2LTEyMS41LDk2LjgyLTE1Ni45NFoiLz4KICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik04MTEuMDksNDQ1Ljk2aDY5Ljk5bDE4Mi4wNi0xODIuMjhjLTM1LjM0LTQ4LjYyLTc4LjIxLTkxLjU5LTEyNi45NC0xMjYuOTNsLTIwNy4zNCwyMDcuNDRjMzYuNDksMjQuOTEsNjUuMzIsNjAuMjQsODIuMjIsMTAxLjc3WiIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTExNjUuMyw1MTAuMzRsLTI1NS4xMy4xNC0xMTIuNzQuMDctMjA0LjM3LjExYy00Mi4yNSwwLTc0LjI0LDQzLjctNTMuNDQsODguMjRsLTE1Ni45NS0uMzFoLS44M2MtNi4zOC0yMS4wMS05LjgyLTQzLjI5LTkuODItNjYuMzksMC03LjQzLjMxLTE0LjY0LDEuMDQtMjEuODZIMzQuN2MtNC42LDI5LjE3LTcuMDEsNTkuMTgtNy4wMSw4OS43MXMyLjQsNjAuNDQsNy4wMSw4OS43Mmw1NzIuMjUtLjQyYzQyLjE0LDAsNzQuMTMtNDMuNiw1My40NC04OC4yNWwxNTcuNzguMjFjNi4zNywyMS4wMyw5LjgyLDQzLjQsOS44Miw2Ni42MSwwLDcuNDItLjMxLDE0LjYzLTEuMDQsMjEuODZoMzM4LjM1YzQuNi0yOS4yOCw3LjAxLTU5LjE5LDcuMDEtODkuNzJzLTIuNC02MC41My03LjAxLTg5LjcxWiIvPgo8L3N2Zz4=">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply — Seeded Early Access</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#02A86B;--gd:#017a4e;--gl:#e6f7f1;
+  --gold:#EEC111;--goldl:#fdf8e0;
+  --ink:#18181a;--ink2:#3c3c3e;--muted:#7a7a72;
+  --border:#e2ddd6;--cream:#faf8f4;--white:#fff;--red:#e05c3a;
+}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100vh}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto;z-index:300;display:flex;align-items:center;justify-content:space-between;padding:0 52px;height:68px;background:rgba(250,248,244,.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 2px 24px rgba(0,0,0,.07)}
+.nav-logo{cursor:pointer;display:flex;align-items:center;text-decoration:none}
+.nav-logo svg{height:46px;width:auto;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 22px;border-radius:100px;font-family:"DM Sans",sans-serif;font-size:.84rem;font-weight:600;cursor:pointer;transition:all .18s;border:none;text-decoration:none}
+.btn-green{background:var(--green);color:var(--white)}
+.btn-green:hover{background:var(--gd);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--ink);border:1.5px solid var(--border)}
+.btn-outline:hover{border-color:var(--green);color:var(--green)}
+
+/* PAGE LAYOUT */
+.page{padding:96px 24px 80px;min-height:100vh;position:relative;overflow:hidden}
+.page::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 10% 10%,rgba(238,193,17,.1) 0%,transparent 55%),radial-gradient(ellipse 50% 40% at 92% 88%,rgba(2,168,107,.09) 0%,transparent 52%);pointer-events:none}
+.page-inner{max-width:720px;margin:0 auto;position:relative;z-index:1}
+
+/* HEADER */
+.page-header{text-align:center;margin-bottom:48px}
+.page-tag{font-family:"DM Mono",monospace;font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green);display:block;margin-bottom:12px}
+.page-header h1{font-family:"Plus Jakarta Sans",sans-serif;font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;line-height:1.14;letter-spacing:-.03em;margin-bottom:12px}
+.page-header h1 em{font-style:italic;color:var(--green)}
+.page-header p{font-size:.97rem;line-height:1.7;color:var(--muted);max-width:480px;margin:0 auto}
+.trust-row{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:18px;flex-wrap:wrap}
+.trust-pill{display:flex;align-items:center;gap:6px;font-family:"DM Mono",monospace;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.trust-pill svg{width:12px;height:12px;color:var(--green);opacity:.7}
+
+/* FORM CARD */
+.form-card{background:var(--white);border:1px solid var(--border);border-radius:24px;padding:44px 48px;box-shadow:0 8px 48px rgba(0,0,0,.07)}
+
+/* FORM SECTIONS */
+.form-section{margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid var(--border)}
+.form-section:last-of-type{border:none;margin-bottom:0;padding-bottom:0}
+.form-section-label{font-family:"DM Mono",monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:18px;display:block}
+
+/* FIELDS */
+.field{margin-bottom:18px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+label.lbl{display:block;font-size:.82rem;font-weight:600;color:var(--ink);margin-bottom:6px}
+.lbl span{color:var(--red);margin-left:2px}
+.field-hint{font-size:.73rem;color:var(--muted);margin-top:4px}
+input[type=text],input[type=email],textarea,select{width:100%;border:1.5px solid var(--border);border-radius:12px;padding:12px 16px;font-size:.9rem;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--white);outline:none;transition:border-color .2s,box-shadow .2s;resize:none}
+input[type=text]:focus,input[type=email]:focus,textarea:focus,select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(2,168,107,.1)}
+input[type=text]::placeholder,input[type=email]::placeholder,textarea::placeholder{color:#c0bbb4}
+input.err,textarea.err{border-color:var(--red)!important;box-shadow:0 0 0 3px rgba(224,92,58,.1)!important}
+textarea{min-height:110px;line-height:1.6}
+.char-count{font-family:"DM Mono",monospace;font-size:.62rem;color:var(--muted);text-align:right;margin-top:4px}
+.char-count.warn{color:var(--red)}
+
+/* PITCH DECK UPLOAD */
+
+
+
+
+
+
+
+
+
+
+
+
+/* SOCIAL */
+.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.social-field{position:relative}
+.social-prefix{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-family:"DM Mono",monospace;font-size:.75rem;color:var(--muted);pointer-events:none;z-index:1}
+.social-field input{padding-left:80px}
+
+/* SUBMIT */
+.submit-wrap{margin-top:32px;text-align:center}
+.btn-submit{background:var(--green);color:var(--white);border:none;padding:16px 48px;border-radius:100px;font-family:"Plus Jakarta Sans",sans-serif;font-size:1rem;font-weight:700;cursor:pointer;transition:all .2s;letter-spacing:-.01em;width:100%;max-width:360px}
+.btn-submit:hover{background:var(--gd);transform:translateY(-2px);box-shadow:0 8px 28px rgba(2,168,107,.3)}
+.btn-submit:disabled{background:var(--border);color:var(--muted);transform:none;box-shadow:none;cursor:not-allowed}
+.submit-note{font-size:.73rem;color:var(--muted);margin-top:10px}
+
+/* SUCCESS STATE */
+.success-screen{display:none;text-align:center;padding:60px 24px}
+.success-icon{width:72px;height:72px;background:var(--gl);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;border:2px solid rgba(2,168,107,.15)}
+.success-icon svg{width:32px;height:32px;color:var(--green)}
+.success-screen h2{font-family:"Plus Jakarta Sans",sans-serif;font-size:1.8rem;font-weight:800;margin-bottom:10px;letter-spacing:-.025em}
+.success-screen p{font-size:.95rem;line-height:1.7;color:var(--muted);max-width:380px;margin:0 auto 28px}
+.success-tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.success-tag{background:var(--gl);border:1px solid rgba(2,168,107,.15);border-radius:100px;padding:6px 16px;font-family:"DM Mono",monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gd)}
+
+/* FOOTER */
+.mini-footer{background:var(--ink);padding:28px 52px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.mini-footer-copy{font-family:"DM Mono",monospace;font-size:.6rem;color:rgba(255,255,255,.2);letter-spacing:.05em}
+.mini-footer-links{display:flex;gap:18px}
+.mini-footer-links a{font-size:.78rem;color:rgba(255,255,255,.4);text-decoration:none;transition:color .18s}
+.mini-footer-links a:hover{color:var(--white)}
+
+@media(max-width:640px){
+  nav{padding:0 20px}
+  .form-card{padding:28px 22px}
+  .field-row,.social-grid{grid-template-columns:1fr}
+  .mini-footer{padding:20px 20px;flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<nav id="main-nav">
+  <a class="nav-logo" href="seeded-landing-page-final.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2351 1000" aria-label="Seeded" role="img" style="height:48px;width:auto;display:block"> <path fill="#232a28" d="M615.22,567.61l58.27-17.79c12.45,32.47,44.04,58.27,88.97,58.27,36.47,0,59.16-18.68,59.16-39.15,0-16.46-11.12-27.58-40.92-37.36l-79.62-24.91c-40.92-12.9-70.73-39.15-70.28-79.18-.44-48.49,46.71-89.41,111.65-89.41s116.99,36.92,133.89,80.07l-56.49,16.46c-12.9-25.35-41.81-42.7-76.95-42.7-30.69,0-50.27,15.57-50.27,33.81,0,13.79,9.34,23.13,29.8,29.36l77.4,24.91c47.6,14.68,83.63,34.7,83.63,85.41,0,53.38-49.82,96.53-124.55,96.53s-126.33-45.82-143.68-94.3Z"/> <path fill="#232a28" d="M908.23,543.15c0-67.17,47.15-118.77,117.88-118.77s116.1,51.15,116.1,115.65c0,7.12,0,13.79-1.33,20.91h-174.82c4,28.91,24.47,51.16,65.39,51.16,28.47,0,45.82-12.9,54.71-29.8l52.93,15.57c-12.9,29.36-49.38,64.05-108.54,64.05-72.06,0-122.33-47.6-122.33-118.77ZM1084.83,524.02c-2.67-27.58-24.02-49.82-59.16-49.82s-56.49,24.02-59.61,49.82h118.77Z"/> <path fill="#232a28" d="M1166.54,543.15c0-67.17,47.15-118.77,117.88-118.77s116.1,51.15,116.1,115.65c0,7.12,0,13.79-1.33,20.91h-174.82c4,28.91,24.47,51.16,65.39,51.16,28.47,0,45.82-12.9,54.71-29.8l52.93,15.57c-12.9,29.36-49.38,64.05-108.54,64.05-72.06,0-122.33-47.6-122.33-118.77ZM1343.14,524.02c-2.67-27.58-24.02-49.82-59.16-49.82s-56.49,24.02-59.61,49.82h118.77Z"/> <path fill="#232a28" d="M1667.72,330.97v324.72h-59.16v-27.58c-16.01,20.46-40.92,33.81-72.51,33.81-62.27,0-111.21-50.71-111.21-118.77s48.93-118.77,111.21-118.77c31.58,0,56.49,12.9,72.51,33.36v-126.78h59.16ZM1610.34,542.7c0-38.7-28.47-65.83-64.06-65.83s-63.16,27.13-63.16,65.83,26.24,66.72,63.16,66.72,64.06-27.58,64.06-66.72Z"/> <path fill="#232a28" d="M1704.95,543.15c0-67.17,47.15-118.77,117.88-118.77s116.1,51.15,116.1,115.65c0,7.12,0,13.79-1.33,20.91h-174.82c4,28.91,24.47,51.16,65.39,51.16,28.47,0,45.82-12.9,54.71-29.8l52.93,15.57c-12.9,29.36-49.38,64.05-108.54,64.05-72.06,0-122.33-47.6-122.33-118.77ZM1881.55,524.02c-2.67-27.58-24.02-49.82-59.16-49.82s-56.49,24.02-59.61,49.82h118.77Z"/> <path fill="#232a28" d="M2206.14,330.97v324.72h-59.16v-27.58c-16.01,20.46-40.92,33.81-72.51,33.81-62.27,0-111.21-50.71-111.21-118.77s48.93-118.77,111.21-118.77c31.58,0,56.49,12.9,72.51,33.36v-126.78h59.16ZM2148.75,542.7c0-38.7-28.47-65.83-64.06-65.83s-63.16,27.13-63.16,65.83,26.24,66.72,63.16,66.72,64.06-27.58,64.06-66.72Z"/> <g> <path fill="#02A86B" d="M201.03,560.85h-27.65l-71.85,71.76c13.91,19.27,30.79,36.15,50.06,50.1l81.79-81.75c-14.36-9.86-25.71-23.77-32.35-40.11Z"/> <path fill="#02A86B" d="M248.86,609.5v113.61c11.55,1.82,23.4,2.76,35.45,2.76s23.85-.95,35.41-2.76v-113.57c-10.89,4.66-22.82,7.22-35.41,7.22s-24.55-2.6-35.45-7.26Z"/> <path fill="#02A86B" d="M335.19,601l81.83,81.79c19.23-13.95,36.15-30.91,50.1-50.1l-93.68-93.6c-3.47,25.67-17.83,47.87-38.26,61.9Z"/> <path fill="#EEC111" d="M319.71,390.45v-113.57c-11.55-1.82-23.36-2.76-35.41-2.76s-23.89.95-35.45,2.76v113.61c10.89-4.66,22.86-7.26,35.45-7.26s24.51,2.56,35.41,7.22Z"/> <path fill="#EEC111" d="M233.38,399.08l-81.79-81.83c-19.27,13.95-36.15,30.87-50.06,50.1l93.64,93.68c3.47-25.71,17.79-47.95,38.21-61.94Z"/> <path fill="#EEC111" d="M367.64,439.2h27.63l71.86-71.94c-13.95-19.19-30.87-36.15-50.1-50.1l-81.83,81.87c14.4,9.83,25.78,23.78,32.45,40.17Z"/> <path fill="#EEC111" d="M507.44,464.61l-100.7.05-44.5.03-80.66.05c-16.67,0-29.3,17.25-21.09,34.83l-61.94-.12h-.33c-2.52-8.29-3.88-17.09-3.88-26.2,0-2.93.12-5.78.41-8.63H61.21c-1.82,11.51-2.77,23.36-2.77,35.41s.95,23.86,2.77,35.41l225.86-.17c16.63,0,29.26-17.21,21.09-34.83l62.27.08c2.51,8.3,3.88,17.13,3.88,26.29,0,2.93-.12,5.78-.41,8.63h133.54c1.82-11.55,2.77-23.36,2.77-35.41s-.95-23.89-2.77-35.41Z"/> </g> </svg></a>
+  <div style="display:flex;align-items:center;gap:12px">
+    <a class="btn btn-outline" href="seeded-landing-page-final.html">← Back to Home</a>
+    <a class="btn btn-green" href="#apply">Apply Now</a>
+  </div>
+</nav>
+
+<div class="page" id="apply">
+  <div class="page-inner">
+
+    <!-- HEADER -->
+    <div class="page-header">
+      <span class="page-tag">Early Founder Access</span>
+      <h1>Tell us about your <em>dream.</em></h1>
+      <p>We're hand-selecting the first cohort of Caribbean founders to launch on Seeded. Share your story and we'll be in touch.</p>
+      <div class="trust-row">
+        <span class="trust-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Responses are private</span>
+        <span class="trust-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>We reply within 48 hours</span>
+        <span class="trust-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Free to apply</span>
+      </div>
+    </div>
+
+    <!-- FORM CARD -->
+    
+<div class="form-card">
+
+      <!-- SUCCESS STATE -->
+      <div class="success-screen" id="success-screen">
+        <div class="success-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2>Application received! 🌱</h2>
+        <p>Thanks for sharing your story. The Seeded team will review your application and reach out within 48 hours.</p>
+        <div class="success-tags">
+          <span class="success-tag">Application Sent</span>
+          <span class="success-tag">48hr Response Time</span>
+          <span class="success-tag">Caribbean Built</span>
+        </div>
+      </div>
+
+      <form action="https://script.google.com/macros/s/AKfycbywoUNCJkWGdJwcXtXOEDt2oNyOAWCU5Gr7RDsVgZF-n0pr2i9oEA7jO_9ItEIFLpkfJQ/exec" method="POST" id="apply-form" onsubmit="handleApply(event)" novalidate>
+
+        <!-- SECTION 1: ABOUT YOU -->
+        <div class="form-section">
+          <span class="form-section-label">01 — About You</span>
+          <div class="field-row">
+            <div class="field">
+              <label class="lbl" for="founder-name">Founder Name <span>*</span></label>
+              <input type="text" id="founder-name" name="founder_name" placeholder="e.g. Marcus Brown" required>
+            </div>
+            <div class="field">
+              <label class="lbl" for="email">Email Address <span>*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label class="lbl" for="country">Country / Territory <span>*</span></label>
+              <select id="country" name="country" required>
+                <option value="" disabled selected>Select your territory</option>
+                <option>Jamaica</option>
+                <option>Trinidad & Tobago</option>
+                <option>Barbados</option>
+                <option>Guyana</option>
+                <option>Saint Lucia</option>
+                <option>Grenada</option>
+                <option>Saint Vincent & the Grenadines</option>
+                <option>Antigua & Barbuda</option>
+                <option>Belize</option>
+                <option>Suriname</option>
+                <option>Bahamas</option>
+                <option>Haiti</option>
+                <option>Dominican Republic</option>
+                <option>Other Caribbean</option>
+                <option>Diaspora (UK)</option>
+                <option>Diaspora (Canada)</option>
+                <option>Diaspora (USA)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="lbl" for="phone">WhatsApp / Phone</label>
+              <input type="text" id="phone" name="phone" placeholder="+1 876 000 0000">
+              <div class="field-hint">Optional — we may reach out via WhatsApp</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 2: YOUR PROJECT -->
+        <div class="form-section">
+          <span class="form-section-label">02 — Your Project</span>
+          <div class="field">
+            <label class="lbl" for="project-name">Project / Business Name <span>*</span></label>
+            <input type="text" id="project-name" name="project_name" placeholder="e.g. Aunty Pat's Pepper Sauce" required>
+          </div>
+          <div class="field">
+            <label class="lbl" for="category">Category <span>*</span></label>
+            <select id="category" name="category" required>
+              <option value="" disabled selected>Select a category</option>
+              <option>Business / Entrepreneur</option>
+              <option>Community Project</option>
+              <option>Agriculture / Food</option>
+              <option>Creative / Arts</option>
+              <option>Technology</option>
+              <option>Education</option>
+              <option>Health</option>
+              <option>NGO / Non-profit</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="lbl" for="elevator-pitch">One-Line Elevator Pitch <span>*</span></label>
+            <input type="text" id="elevator-pitch" name="elevator_pitch" placeholder="e.g. Bottling 3 generations of Jamaican pepper sauce for regional supermarkets." maxlength="120" required>
+            <div class="char-count" id="pitch-count">0 / 120</div>
+          </div>
+          <div class="field">
+            <label class="lbl" for="project-details">Project Details &amp; Solution <span>*</span></label>
+            <textarea id="project-details" name="project_details" placeholder="Tell us more — what problem are you solving? Who is your customer? What makes your solution unique? What have you built so far?" maxlength="1200" required></textarea>
+            <div class="char-count" id="details-count">0 / 1200</div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label class="lbl" for="funding-goal">Funding Goal (USD) <span>*</span></label>
+              <select id="funding-goal" name="funding_goal" required>
+                <option value="" disabled selected>Select a range</option>
+                <option>Under $1,000</option>
+                <option>$1,000 – $5,000</option>
+                <option>$5,000 – $10,000</option>
+                <option>$10,000 – $25,000</option>
+                <option>$25,000 – $50,000</option>
+                <option>Over $50,000</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="lbl" for="stage">Business Stage</label>
+              <select id="stage" name="stage">
+                <option value="" disabled selected>Select a stage</option>
+                <option>Idea / Pre-revenue</option>
+                <option>Early stage (some customers)</option>
+                <option>Growing (consistent revenue)</option>
+                <option>Established (looking to expand)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 3: PITCH DECK -->
+        <div class="form-section">
+          <span class="form-section-label">03 — Pitch Deck</span>
+          <div class="field">
+            <label class="lbl" for="pitch_link">Pitch Deck Link
+              <span style="color:var(--muted);font-weight:400;font-size:.78rem;margin-left:6px">(Google Drive, Dropbox, Notion, Canva — anything shareable)</span>
+            </label>
+            <div style="position:relative">
+              <span style="position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </span>
+              <input type="url" id="pitch_link" name="pitch_link" placeholder="https://drive.google.com/..." style="padding-left:38px">
+            </div>
+            <div class="field-hint" style="margin-top:6px">
+              💡 <strong>Google Drive:</strong> right-click your file → Share → Anyone with the link → Copy link.
+              &nbsp;No deck yet? Leave blank — we'll ask when we follow up.
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 4: HOW TO REACH YOU -->
+        <div class="form-section">
+          <span class="form-section-label">04 — Social &amp; Links</span>
+          <div class="social-grid">
+            <div class="social-field field">
+              <label class="lbl" for="instagram">Instagram</label>
+              <div style="position:relative"><span class="social-prefix">instagram.com/</span><input type="text" id="instagram" name="instagram" placeholder="yourhandle" style="padding-left:110px"></div>
+            </div>
+            <div class="social-field field">
+              <label class="lbl" for="website">Website / Link</label>
+              <input type="text" id="website" name="website" placeholder="https://yoursite.com">
+            </div>
+          </div>
+          <div class="field">
+            <label class="lbl" for="how-heard">How did you hear about Seeded?</label>
+            <select id="how-heard" name="how_heard">
+              <option value="" disabled selected>Select one</option>
+              <option>Instagram</option>
+              <option>Twitter / X</option>
+              <option>WhatsApp Group</option>
+              <option>Facebook</option>
+              <option>Friend / Word of mouth</option>
+              <option>University / College</option>
+              <option>Google Search</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- SUBMIT -->
+        <div class="submit-wrap">
+          <button type="submit" class="btn-submit" id="submit-btn">Submit Application</button>
+          <p class="submit-note">By submitting you agree to our Terms of Service and Privacy Policy. Your information is kept private and shared only with the Seeded team.</p>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="mini-footer">
+  <span class="mini-footer-copy">© 2025 Seeded · Caribbean Impact Funding Network</span>
+  <div class="mini-footer-links">
+    <a href="seeded-landing-page-final.html">← Back to Home</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll', () => {
+  document.getElementById('main-nav').classList.toggle('scrolled', scrollY > 40);
+});
+
+// Char counters
+document.getElementById('elevator-pitch').addEventListener('input', function() {
+  const n = this.value.length, el = document.getElementById('pitch-count');
+  el.textContent = n + ' / 120';
+  el.classList.toggle('warn', n > 100);
+});
+document.getElementById('project-details').addEventListener('input', function() {
+  const n = this.value.length, el = document.getElementById('details-count');
+  el.textContent = n + ' / 1200';
+  el.classList.toggle('warn', n > 1100);
+});
+
+
+
+// ── FORM SUBMISSION ──────────────────────────────────────────────────────
+// Apps Script blocks CORS on fetch() POST requests.
+// Solution: submit into a hidden <iframe> — no CORS, works every time.
+
+function handleApply(e) {
+  e.preventDefault();
+  const form = e.target;
+  let valid = true;
+
+  // Validate required fields
+  form.querySelectorAll('[required]').forEach(field => {
+    field.classList.remove('err');
+    if (!field.value.trim()) {
+      field.classList.add('err');
+      valid = false;
+    }
+  });
+
+  if (!valid) {
+    form.querySelector('.err').scrollIntoView({behavior:'smooth', block:'center'});
+    return;
+  }
+
+  const btn = document.getElementById('submit-btn');
+  btn.textContent = 'Sending…';
+  btn.disabled = true;
+
+  // Create a hidden iframe to receive the response (avoids CORS)
+  const iframeName = 'submit-frame-' + Date.now();
+  const iframe = document.createElement('iframe');
+  iframe.name = iframeName;
+  iframe.style.display = 'none';
+  document.body.appendChild(iframe);
+
+  // Point the form at the iframe, submit, then show success after 2.5s
+  form.target = iframeName;
+  form.method = 'POST';
+
+  // We trust the submit went through — Apps Script always returns 302 redirect
+  // which the iframe catches silently. Show success after a short delay.
+  iframe.onload = function() {
+    // Success — hide form, show confirmation
+    form.style.display = 'none';
+    document.getElementById('success-screen').style.display = 'block';
+    window.scrollTo({top: 0, behavior: 'smooth'});
+    // Clean up iframe after a moment
+    setTimeout(() => iframe.remove(), 3000);
+  };
+
+  // Fallback timeout in case onload doesn't fire (some browsers)
+  setTimeout(function() {
+    if (form.style.display !== 'none') {
+      form.style.display = 'none';
+      document.getElementById('success-screen').style.display = 'block';
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+    iframe.remove();
+  }, 4000);
+
+  // Actually submit the form
+  form.submit();
+}
+
+// Remove error state on input
+document.querySelectorAll('input,textarea,select').forEach(el => {
+  el.addEventListener('input', () => el.classList.remove('err'));
+  el.addEventListener('change', () => el.classList.remove('err'));
+});
+</script>
+</body>
+</html>
